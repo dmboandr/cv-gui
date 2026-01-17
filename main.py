@@ -12,7 +12,7 @@ import os  # модуль для манипуляции директориями
 import threading  # модуль для манипуляций над потоками
 from ultralytics import solutions
 import queue
-
+# ЭТО МОЙ КОММЕНТАРИЙ
 
 class VideoProcessorApp:
     def __init__(self, root):
